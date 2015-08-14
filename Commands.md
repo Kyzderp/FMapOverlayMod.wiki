@@ -13,7 +13,7 @@ Displays the overlay after you have already run /f map.
 Clears the current display.
 
 ####/fmo lock
-Since the overlay moves with your feet position, use /fmo lock to lock it at your current position.
+Since the overlay moves with your feet position, use /fmo lock to lock it at your current position. Note that if you lock it and then go beneath the overlay, you can no longer see it. I don't know why.
 
 ####/fmo unlock
 Use /fmo unlock to unlock the position of the overlay if you have locked it using /fmo lock.
