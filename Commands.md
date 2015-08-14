@@ -1,4 +1,4 @@
-The shortcut key (default L) is much easier to use than the commands; only "clear", "lock", and "unlock" are used commonly. Pressing the shortcut key is equivalent to doing /f map first and then /fmo display.
+The shortcut key (default L) is much easier to use than the commands; only "clear", "lock", and "unlock" are used commonly. Pressing the shortcut key is equivalent to doing /f map first and then /fmo display, while of course turning on the display.
 
 ####/fmo on
 Turns the display on. Without it on, you won't see anything.
