@@ -17,4 +17,4 @@ Make sure that your LiteLoader matches the version the AutoCraft you're download
 Once you have LiteLoader, the rest is easy. Simply download the FMapOverlay mod from the below link and drag it into the "mods" folder under the .minecraft folder.
 
 ####Download Links####
-* 1.7.2
+* 1.7.2 [v0.9.2](http://www.mediafire.com/download/942v8deup7am4j5/mod_fmapoverlay_0.9.2_mc1.7.2.litemod)
