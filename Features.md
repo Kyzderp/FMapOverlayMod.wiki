@@ -1,4 +1,4 @@
-FMapOverlay works by looking at your chat, parsing the /f map, then displaying a visual overlay of the faction claims.
+FMapOverlay works by looking at your chat, parsing the /f map, then displaying a visual overlay of the faction claims. Note that this may not work on servers other than TE if their Factions plugin is newer! The newer /f map is larger and my derpy hardcoded values do not support that currently.
 
 ###General Usage
 The shortcut key (not bound by default) can be changed by going into Minecraft Options > Controls and changing the "FMapOverlay Shortcut" key. 
