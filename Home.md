@@ -7,3 +7,5 @@ FMapOverlay is a LiteMod for Minecraft that parses /f map output from the Factio
 * [Commands](https://github.com/Kyzderp/FMapOverlayMod/wiki/Commands)
 * [Download and Installation](https://github.com/Kyzderp/FMapOverlayMod/wiki/Download-and-Installation)
 * [Changelog](https://github.com/Kyzderp/FMapOverlayMod/wiki/Changelog)
+
+![](http://puu.sh/jKjMm/1ee30235f4.png)
